@@ -1,3 +1,8 @@
+## Version 1.4.3 of the Moodle driprelease tool Dec 2026
+Stricter validation of the activity type (modtype) parameter on the drip release
+page. Upgrading is recommended for all sites.
+Thanks to Adam Jenkins for reporting this.
+
 ## Version 1.4.2 of the Moodle driprelease tool Oct 2026
 Fixed a "Modulo by zero" exception on the drip release page when the
 activities per session setting was missing or zero (e.g. when admin setting
