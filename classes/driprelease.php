@@ -15,7 +15,9 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 namespace tool_driprelease;
+
 use core_availability\tree;
+
 /**
  * Class driprelease
  *
